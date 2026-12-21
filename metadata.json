@@ -1,0 +1,6 @@
+{
+  "name": "LoanFree",
+  "description": "Indian FinTech loan repayment companion app and startup platform helping borrowers plan EMIs, calculate daily savings goals, track payments, and become debt-free faster.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
